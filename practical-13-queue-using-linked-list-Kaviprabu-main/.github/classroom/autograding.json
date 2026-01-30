@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "Queue using Linked List 1",
+      "setup": "",
+      "run": "javac LinkedQueue.java && java LinkedQueue",
+      "input": "1 2 3 null 1 4 2 3",
+      "output": "Enter integers to create nodes (enter a non-integer to exit):\r\nQueue using Linked List created\r\nQueue\r\n1 -> 2 -> 3 -> null\r\n1.EnQueue\r\n2.DeQueue\r\n3.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nAfter EnQueue\r\n1 -> 2 -> 3 -> 4 -> null\r\n1.EnQueue\r\n2.DeQueue\r\n3.Exit\r\nEnter your choice:\r\nDeleted Element:1\r\nAfter DeQueue\r\n2 -> 3 -> 4 -> null\r\n1.EnQueue\r\n2.DeQueue\r\n3.Exit\r\nEnter your choice:\r\n",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
